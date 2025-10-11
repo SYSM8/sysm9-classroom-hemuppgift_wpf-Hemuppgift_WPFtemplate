@@ -7,6 +7,21 @@
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
     <Grid>
+        
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*" />
+            <RowDefinition Height="*" />
+                </Grid.RowDefinitions>
+        
+        <Grid.ColumnDefinitions>
+            <ColumnDefiniton Width="*" />
+            <ColumnDefiniton Width="*" />
+                </Grid.ColumnDefinitions>
+        
+        <Button x:Name="OpenGrid" Click="Open_GridWindow" Grid.Row="0" Grid.Column="0" Content="Grid" />
+        <Button x:Name="OpenStackPanel" Click="Open_StackPanelWindow" Grid.Row="0" Grid.Column="1" Content="StackPanel" />
+        <Button x:Name="OpenWrapPanel" Click="Open_WrapPanelWindow" Grid.Row="1" Grid.Column="0" Content="WrapPanel" />
+        <Button x:Name="OpenDockPanel" Click="Open_DockPanelWindow" Grid.Row="1" Grid.Column="1" Content="DockPanel" />
 
     </Grid>
 </Window>

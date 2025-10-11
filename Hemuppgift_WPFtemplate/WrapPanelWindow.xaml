@@ -1,0 +1,41 @@
+<Window x:Class="Hemuppgift_WPFtemplate.WrapPanelWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:local="clr-namespace:Hemuppgift_WPFtemplate"
+        mc:Ignorable="d"
+        Title="WrapPanelWindow" Height="450" Width="800">
+
+    <ScrollViewer HorizontalScrollBarVisibility="Auto" VerticalScrollBarVisibility="Auto">
+
+        <StackPanel margin="10">
+
+
+            <StackPanel Orientation="Horizontal" x:Name="RadioButtons" HorizontalAlignment="Left"
+                        VerticalAlignment="Top">
+
+                <RadioButton x:Name="Horizontal" Click="SwapOrientation" IsChecked="True" >Horizontal</RadioButton>
+                <RadioButton x:Name="Vertical" Click="SwapOrientation" IsChecked="False">Vertical</RadioButton>
+
+            </StackPanel>
+
+            <WrapPanel x:Name="Ellipses" Orientation="Horizontal" margin="10" HorizontalAlignment="Left"
+                        VerticalAlignment="Top">
+
+                <Ellipse Fill="Red" Width="100" Height="100" Margin="5" />
+                <Ellipse Fill="Orange" Width="90" Height="90" Margin="5" />
+                <Ellipse Fill="Yellow" Width="80" Height="80" Margin="5" />
+                <Ellipse Fill="LightGreen" Width="70" Height="70" Margin="5" />
+                <Ellipse Fill="Green" Width="60" Height="60" Margin="5" />
+                <Ellipse Fill="LightBlue" Width="50" Height="50" Margin="5" />
+                <Ellipse Fill="Blue" Width="40" Height="40" Margin="5" />
+                <Ellipse Fill="Black" Width="30" Height="30" Margin="5" />
+
+            </WrapPanel>
+
+        </StackPanel>
+        
+    </ScrollViewer>
+
+</Window>

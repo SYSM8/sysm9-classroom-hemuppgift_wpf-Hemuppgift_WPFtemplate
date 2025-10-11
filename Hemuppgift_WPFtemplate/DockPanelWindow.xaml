@@ -1,0 +1,20 @@
+<Page x:Class="Hemuppgift_WPFtemplate.DockPanelWindow"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+      xmlns:local="clr-namespace:Hemuppgift_WPFtemplate"
+      mc:Ignorable="d"
+      Title="DockPanelWindow" Height="450" Width="800">
+
+    <DockPanel>
+        
+        <Button DockPanel.Dock="Left" Content="Left" Margin="5" Height="30" Width="80" />
+        <Button DockPanel.Dock="Top" Content="Top" Margin="5" Height="30" Width="80" />
+        <Button DockPanel.Dock="Right" Content="Right" Margin="5" Height="30" Width="80" />
+        <Button DockPanel.Dock="Bottom" Content="Bottom" Margin="5" Height="30" Width="80" />
+        <Button x:Name="Mid" Content="Center" Margin="5" Height="30" Width="80" Click="ShowImage" />
+        
+    </DockPanel>
+
+</Page>
